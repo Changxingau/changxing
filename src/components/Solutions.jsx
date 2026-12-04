@@ -11,8 +11,8 @@ function Solutions() {
         <div className='Block solutionsBlock' id='solutions'>
             <div className="sectionHead">
                 <p className='subHead'>Services</p>
-                <p className="heading blockHeading" style={{ maxWidth: "420px" }}>There is something for every team</p>
-                <p className="desc blockDesc" style={{ maxWidth: "520px" }}>Discover how the service meets your team's unique needs and helps you solve even most security challenges.</p>
+                <p className="heading blockHeading" style={{ maxWidth: "420px" }}>A clear scope. Practical outcomes.</p>
+                <p className="desc blockDesc" style={{ maxWidth: "520px" }}>Choose a focused assessment or implementation engagement, with agreed deliverables, evidence and review.</p>
             </div>
 
             <div className="solutions">
