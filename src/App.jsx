@@ -6,6 +6,7 @@ import Sidebar from './components/Sidebar';
 import Features from './components/Features';
 import Solutions from './components/Solutions';
 import Team from './components/Team';
+import Labs from './components/Labs';
 import Faq from './components/Faq';
 import Join from './components/Join';
 import Footer from './components/Footer';
@@ -23,6 +24,7 @@ function App() {
       <Features />
       <Solutions />
       <Team />
+      <Labs />
       <Faq />
       <Join />
       <Footer />

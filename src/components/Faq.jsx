@@ -1,36 +1,3 @@
-import React from 'react';
 import useFaq from '../hooks/useFaq';
-
-// CSS
-import "../styles/Faq.css";
-
-// Boxicons
-import "boxicons";
-
-function Faq() {
-    const { questions, openFaqs, toggleFaq } = useFaq();
-
-    return (
-        <div className='Block faqBlock' id='faq'>
-            <center><p className="subHead">FAQ</p></center>
-            <center><p className="heading blockHeading">Questions you might have</p></center>
-            <center>
-                <p className="desc blockDesc">Explore our FAQs to learn more about how our service works, what it offers, and how it can help you secure your enterprise assets.</p>
-            </center>
-
-            <div className="faqs">
-                {questions.map((faq, index) => (
-                    <div key={index} className="faq" onClick={() => toggleFaq(index)}>
-                        <div>
-                            <p style={{ lineHeight: "1.5em" }}>{faq.question}</p>
-                            <box-icon name={openFaqs[index] ? 'x' : 'plus'} color="white"></box-icon>
-                        </div>
-                        <span style={{ display: openFaqs[index] ? 'flex' : 'none' }}>{faq.answer}</span>
-                    </div>
-                ))}
-            </div>
-        </div>
-    );
-}
-
-export default Faq;
+import '../styles/Faq.css';
+export default function Faq(){const {questions,openFaqs,toggleFaq}=useFaq();return <section className="Block faqBlock" id="faq"><div className="section-intro"><p className="subHead">FAQ</p><h2 className="heading blockHeading">Questions you might have</h2><p className="desc blockDesc">Understand our approach, scope and how to start a conversation.</p></div><div className="faqs">{questions.map((faq,index)=><div key={faq.question} className="faq"><button type="button" className="faq-toggle" aria-expanded={!!openFaqs[index]} aria-controls={'faq-answer-'+index} onClick={()=>toggleFaq(index)}><span>{faq.question}</span><span aria-hidden="true">{openFaqs[index]?'−':'+'}</span></button><p id={'faq-answer-'+index} hidden={!openFaqs[index]}>{faq.answer}</p></div>)}</div></section>}

@@ -1,20 +1,2 @@
-import React from 'react';
-
-// CSS
-import "../styles/Join.css";
-
-function Join() {
-    return (
-        <div className='Block joinBlock' id='join'>
-            <center><p className='subHead' style={{ position: "relative", zIndex: 2 }}>Contact US</p></center>
-            <center><p className="heading" style={{ position: "relative", zIndex: 2 }}>Enter Your Email <br /><span style={{ color: "#ffffffb3" }}>Be the first to get in touch</span></p></center>
-
-            <form className='list'> 
-                <input type="email" placeholder='Enter your email' required />
-                <button type="submit">Contact US</button>
-            </form>
-        </div>
-    )
-}
-
-export default Join
+import '../styles/Join.css';
+export default function Join(){return <section className="Block joinBlock" id="join"><div className="section-intro"><p className="subHead">Contact</p><h2 className="heading blockHeading">Tell us what you need to secure.</h2><p className="desc blockDesc">Describe your platform, the problem and the outcome you need. We will review the enquiry personally.</p><div className="contact-actions"><a className="wait" href="mailto:decymberadmin@gmail.com?subject=Decymber%20website%20enquiry">Email Decymber</a><a href="mailto:decymberadmin@gmail.com">decymberadmin@gmail.com</a></div><p className="contact-note">The email button opens your mail app. Please do not send passwords, tokens or confidential customer data.</p></div></section>}

@@ -8,9 +8,9 @@ function Features() {
     return (
         <div className='Block featuresBlock' id='features'>
             <center><p className='subHead'>Solutions</p></center>
-            <center><p className="heading blockHeading">It’s packed with all you need</p></center>
+            <center><h1 className="heading blockHeading">Security for cloud, identity and AI.</h1></center>
             <center>
-              <p className="desc blockDesc">Discover our Solution designed to enables you to innovate securely, confidently, and efficiently in a rapidly evolving digital world. Explore how we help you achieve more with ease.</p>
+              <p className="desc blockDesc">Decymber brings security architecture, assessment and practical implementation to your digital systems. Start with a clear question and a defined scope.</p>
             </center>
 
             <div className="features">

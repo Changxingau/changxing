@@ -1,25 +1,5 @@
-import { useState } from "react";
-
-const useSolutions = () => {
-    const [solutions] = useState([
-        {
-            img: "/solutions/s1.avif",
-            title: "Cloud Security",
-            description: "Utilizing leading tools (Terraform, CloudFormation, etc.) to build fully automated cloud security defense systems."
-        },
-        {
-            img: "/solutions/s2.avif",
-            title: "Blockchain Security",
-            description: "Conducting penetration testing, risk assessments, and continuous monitoring to secure blockchain platforms and digital assets."
-        },
-        {
-            img: "/solutions/s3.avif",
-            title: "AI Security",
-            description: "Innovatively developing AI Agent Sandboxing technology to isolate and manage AI agent behaviors in desktop and multi-agent systems, preventing potential risks."
-        }
-    ]);
-
-    return solutions;
-};
-
-export default useSolutions;
+export default function useSolutions() { return [
+{img:'/solutions/s1.avif',title:'Architecture & assessment',description:'Clarify your environment, review security boundaries and produce a prioritised set of findings, controls and next steps.'},
+{img:'/solutions/s2.avif',title:'Identity & integration',description:'Design authentication, federation, delegation and access controls, with explicit responsibilities and integration requirements.'},
+{img:'/solutions/s3.avif',title:'AI security evaluation',description:'Plan and run authorised checks against agreed agent and application behaviours. Report observed results, remediation and the limits of the evidence.'}
+]; }

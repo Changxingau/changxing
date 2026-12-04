@@ -1,31 +1,6 @@
-// useFeatures.js
-import { useState } from 'react';
-
-const useFeatures = () => {
-    const [features] = useState([
-        {
-            title: "Cloud Security Solutions",
-            description: "Using automated DevSecOps strategies to construct, manage, and monitor security policies across multi-cloud environments (AWS, Azure, GCP), ensuring that enterprise data and applications remain protected from threats.",
-            image: "/features/f1.avif"
-        },
-        {
-            title: "Blockchain Security Assurance",
-            description: "Providing comprehensive blockchain security assessments, penetration testing, and risk modeling to ensure that decentralized applications, APIs, and mobile platforms are secure.",
-            image: "/features/f2.avif"
-        },
-        {
-            title: "AI Security and Governance",
-            description: "Leveraging award-winning AI security hackathon experience and AI Governance certification to develop Agent Sandboxing technology that isolates and monitors AI agent behaviors. This ensures safe operation of LLMs and multi-agent systems in real-world environments.",
-            image: "/features/f3.avif"
-        },
-        {
-            title: "Security Automation and Compliance",
-            description: "Integrating advanced security automation tools with formal verification methods for continuous policy generation and validation, enabling real-time compliance and rapid incident response.",
-            image: "/features/f4.avif"
-        }
-    ]);
-
-    return features;
-};
-
-export default useFeatures;
+export default function useFeatures() { return [
+{title:'Cloud Security Solutions',description:'Review and improve security architecture, identity boundaries and infrastructure-as-code practices across AWS, Azure and Google Cloud. Scope and validation are agreed for your environment.',image:'/features/f1.avif'},
+{title:'Blockchain Security Assurance',description:'Assess blockchain infrastructure, APIs and application security through scoped architecture reviews, risk analysis and authorised testing.',image:'/features/f2.avif'},
+{title:'AI Security and Governance',description:'Understand agent identities, tool permissions, data exposure and governance gaps. Define practical controls and evidence-based evaluations for your intended AI use.',image:'/features/f3.avif'},
+{title:'Security Automation and Identity',description:'Connect IAM and CIAM design with repeatable configuration, policy checks and audit evidence. Automate defined tasks while retaining human review for consequential decisions.',image:'/features/f4.avif'}
+]; }
